@@ -22,14 +22,16 @@ Yesterday we had the one-on-one and the weekly quiz. Started the design for proj
 Yesterday I was preparing myself for mock interviews and assessments. Today we will learn about MVC and Spring Boot. After training, I want to study for the QC.
 # 25.05.2022
 ## Vijaya
-
+Yesterday we have learned Spring Boot, Benefit and Features pf Spring boot, Spring MVC
+Spring MVC Annotation. I submitted my portfolio also. Today we will learn Spring Environment, Spring Data and Overview of AOP.
 ## Paweł
-
+Yesterday we learned about Spring Boot. In addition we worked on the preparations for our project 2. We discussed some organizational matters and prepared the readme.md file. Today we are going to continue learning about Spring and I will try to use my spare time to prepare for QC.
 ## Andres
-
+Yesterday we learned about Spring boot, Spring MVC, structures, beans, architecture, Spring MVC application flow, and annotations. We also worked on a spring boot demo. Today we will learn about Spring data and AOP.
 ## Nicolae
-
+Yesterday we learned about Spring Boot and SpringMVC. We also did a demo with Spring Boot. After work I did prepare myself for QC ad started working on my Portfolio. Today we are gonna learn about Spring Environments, Spring Data and Spring Data Annotations.
 ## Katarzyna
+Yesterday we discussed Spring boot and Spring MVC. After discussing these topics, we did a demo to see how it Spring boot works. Today, after the training, I want to add my portfolio.
 # 26.05.2022
 ## Vijaya
 
