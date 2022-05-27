@@ -34,23 +34,24 @@ Yesterday we learned about Spring Boot and SpringMVC. We also did a demo with Sp
 Yesterday we discussed Spring boot and Spring MVC. After discussing these topics, we did a demo to see how it Spring boot works. Today, after the training, I want to add my portfolio.
 # 26.05.2022
 ## Vijaya
-
+Free day.
 ## Paweł
-
+Today other students had a holiday. I worked on my notes. I reviewed the notes from last week and worked on the notes from the current week. I also reviewed the API connectivity training.
 ## Andres
-
+Free day.
 ## Nicolae
-
+Free day.
 ## Katarzyna
+
 # 27.05.2022
 ## Vijaya
-
+Last Wednesday we have learned Spring Data, Spring Annotation, Spring Aop, Join Point and Point cut expressions. Yesterday revised spring Boot Today will learn Transaction propagation Strategies.
 ## Paweł
-
+Today I intend to take part in the training sessions. In addition I intend to finalize the notes from this week's training sessions.
 ## Andres
-
+On Wednesday we learned about Spring Data JPA, Interfaces inheritance hierarchy, additional JPA Annotations, Spring AOP, its architecture, JoinPoint interface, and Pointcut expressions. Today we will learn about transaction propagation strategies, and the use of RestTemplate.
 ## Nicolae
-
+On Wednesday we learned about Spring Data JPA and Spring AOP. Also we made a demo with Spring. Yesterday I did my portfolio and send it for review. Today we are gonna learn about Transactional and the use of RestTemplate.
 ## Katarzyna
-
+Yesterday we discussed the project. Today we will learn about using RestTemplate and Transaction propagation strategies.
 
