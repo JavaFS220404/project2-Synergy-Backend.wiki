@@ -11,15 +11,15 @@ Last Friday we worked on the PokeExercise. Over the weekend I reviewed the mater
 During the weekend I was preparing for today's assessments and mock interview. I have also done the diagram for the database for project 2. Today we want to talk more about our project and Focus on it.
 # 31.05.2022
 ## Vijaya
-
+Yesterday I  have given assessment and done mock interview also. We have started implemented our Project2. Today we will learn Variables and Datatypes,AngularJs and SPA.
 ## Paweł
-
+Yesterday we had assessments and 1 on 1 interviews. We also worked on the backend of Project 2. Today we will start learning about Angular.
 ## Andres
-
+Yesterday we had the weekly quiz and after that the one on one meetings. We also worked on project 2, adding the DAOs, services, and controllers. Today we will learn about variable data types, classes and access modifiers, decorators, interfaces, Node as aJS runtime, and Angular.
 ## Nicolae
-
+Yesterday we had the weekly quiz and the one-on-one meeting. We also did some implementation on the project. Today we are gonna learn about TypeScript and Angular.
 ## Katarzyna
-
+Yesterday we had assessment and mock interview. We have started creating backend in our project. Todday  we will learn about Angular.
 # 1.06.2022
 ## Vijaya
 
