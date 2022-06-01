@@ -22,15 +22,15 @@ Yesterday we had the weekly quiz and the one-on-one meeting. We also did some im
 Yesterday we had assessment and mock interview. We have started creating backend in our project. Todday  we will learn about Angular.
 # 1.06.2022
 ## Vijaya
-
+Yesterday have learned NodeJS, NPM, Angular, Angular file structure, Type Script, Type Script Data types and Data Binding. Yesterday I have gone through Angular demo. Today we will learn Services and dependencies. We will prepare QC for Tomorrow.
 ## Paweł
-
+Yesterday we started learning about NodeJS and Angular. Today we will continue and do a related challenge.
 ## Andres
-
+Yesterday we learned about NodeJS, Node Package Manager (NPM), Angular, Angular File Structure, TypeScript (TS), TS Datatypes, TS Classes, Angular Components, NgModule, Single Page Application (SPA), Routing, Data binding, and Webpack. Today we will learn about component lifecycle methods, structural directives, and attribute directives.
 ## Nicolae
-
+Yesterday we learned about NodeJS, Angular, TypeScript, TS Datatype, Single Page Application and Data binding. Today we will learn about component lifecycle methods, attribute directives.
 ## Katarzyna
-
+Yesterday we were learning about NodeJS and Angular. We also were doing some demos to see how it works. Today we will discuss component lifecycle methods and attribute and structural directives. After the training I want to prepare myself for the tommorow's QC.
 # 2.06.2022
 ## Vijaya
 
