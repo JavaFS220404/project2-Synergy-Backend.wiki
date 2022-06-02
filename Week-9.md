@@ -33,15 +33,15 @@ Yesterday we learned about NodeJS, Angular, TypeScript, TS Datatype, Single Page
 Yesterday we were learning about NodeJS and Angular. We also were doing some demos to see how it works. Today we will discuss component lifecycle methods and attribute and structural directives. After the training I want to prepare myself for the tommorow's QC.
 # 2.06.2022
 ## Vijaya
-
+Yesterday we have build Angular application and created our own component. We have learned AngularJS vs Angular vs Angular4, Angular Directives and Pipes. Today we are going to learn HTTP client, Pub/sub design pattern. We have weekly QC also.
 ## Paweł
-
+Yesterday we did an Angular challenge, then we learned about directives and pipes. After the training our team worked on the FE of our P2. Today we will continue learning about FE development and we will also take part in QC.
 ## Andres
-
+Yesterday we worked in groups building a single page application using Angular. After that we learned about the difference between AngularJS, Angular, and Angular4+. We also learned about Angular Directives, and Pipes. We then worked on Project 2. Today we will learn about services and dependency injection, setting up routing, and route guards.
 ## Nicolae
-
+Yesterday we did an Angular application in our team. We learned about Pipes, Structural directives, attribute directives. Today we are going to learn about HttpClient, Observables, Subjects. Also, today is weekly QC.
 ## Katarzyna
-
+Yesterday we were given a task to practice Angular. We later discussed the differences between AngularJS, Angular, and Angular4 +. We also talked about Angular Directives and pipes. We also had some time to work on the project. Today, after the training, I would like to focus on project 2.
 # 3.06.2022
 ## Vijaya
 
