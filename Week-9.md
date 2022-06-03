@@ -44,12 +44,12 @@ Yesterday we did an Angular application in our team. We learned about Pipes, Str
 Yesterday we were given a task to practice Angular. We later discussed the differences between AngularJS, Angular, and Angular4 +. We also talked about Angular Directives and pipes. We also had some time to work on the project. Today, after the training, I would like to focus on project 2.
 # 3.06.2022
 ## Vijaya
-
+Yesterday we have learned Services, Lifecycle Hooks, Event Emitters, Publisher/subscriber design pattern, Observable design pattern, RxJs and HTTP Client and Jasmine and Karma. We have given weekly QC also. Today we are going learn Full Stack demo Spring/Angular. Over the weekend I will prepare for assessment and Mock interview and will work one project2.
 ## Paweł
-
+Yesterday we wrapped up the topics concerning Angular and testing. Later we had QC. Today we will do a live Full-stack demo and work on our project.
 ## Andres
-
+Yesterday we learned about services, lifecycle hooks, event emitters, publisher/subscriber design pattern, observable design patter, angular observable objects, RxJs (Reactive eXtension for JavaScript), HttpClient, Jasmine and Karma. Today we will do a full stack demo and work on project 2.
 ## Nicolae
-
+Yesterday we learned about Services, Lifecycle Hooks, Observable Object. HttpClient, Jasmine and Karma. We also had the QC. Today we are gonna do a full stack demo with Angular and Spring and working on the project 2.
 ## Katarzyna
-
+Yesterday we learned about Lifecycle Hooks, Event Emitters, Publisher / Subscriber design pattern and Jasmine and Karma. Today we're going to do full stack demo. After that I want to work on my project.
