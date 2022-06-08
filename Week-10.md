@@ -28,14 +28,19 @@ Last Friday we did  Full Stack demo using Spring and Angular. During the weekend
 
 # 8.06.2022
 ## Vijaya
+Yesterday we have given weekly Quiz and assessment. After that we have worked on portfolio and project2. Today we are going to learn Docker and continue work on project.
 
 ## Paweł
+Yesterday we had a quiz and 1on1s. After that I insalled Docker and worked on P2. Today we will be learning about Docker and working on P2.
 
 ## Andres
+Yesterday we had the one on ones, and we did the weekly quizzes. After that we worked on our project 2. Today we will learn about containerization, Docker architecture, daemon, images, containers, keywords, building an image, creating a container, and managing containers.
 
 ## Nicolae
+Yesterday we had the weekly Quiz and the one-on-ones. During the day we worked on the project. Today we are gonna learn about Docker, AWS EC2, Containerization. We will also continue working on the project.
 
 ## Katarzyna
+Yesterday we had mock interviews and assessments. We had a project day, so we were working on project2. Today we will be learning about Docker.
 
 # 9.06.2022
 ## Vijaya
