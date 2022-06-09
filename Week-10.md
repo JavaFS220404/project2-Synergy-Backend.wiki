@@ -46,7 +46,7 @@ Yesterday we had mock interviews and assessments. We had a project day, so we we
 ## Vijaya
 
 ## Paweł
-
+Yesterday we learned about Docker and EC2. We also worked on the project. Today we will talk about DevOps and do Docker exercises. We will also have QC and work on P2.
 ## Andres
 Yesterday we learned about containerization, containers, containers vs virtual machines, Docker, its application flow,  Dockerfile, Docker images, Docker container states,  and Spinning up, and EC2, with the AWS console. Today we will study about Jenkins and Maven Review.
 
