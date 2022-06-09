@@ -48,10 +48,13 @@ Yesterday we had mock interviews and assessments. We had a project day, so we we
 ## Paweł
 
 ## Andres
+Yesterday we learned about containerization, containers, containers vs virtual machines, Docker, its application flow,  Dockerfile, Docker images, Docker container states,  and Spinning up, and EC2, with the AWS console. Today we will study about Jenkins and Maven Review.
 
 ## Nicolae
+Yesterday we learned about Docker and AWS EC2. Also, worked on the project 2. Today we are gonna do demo with Docker and AWS EC2, having the weekly QC and finalize the project.
 
 ## Katarzyna
+Yesterday we learned about Containers, Containerization, Virtual Machines, Docker and EC2. Today we will discuss DevOps, Continous integration, Continous deployment,  Continous delivery, Jenkins, Maven and Agile.
 
 # 10.06.2022
 ## Vijaya
