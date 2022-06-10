@@ -58,11 +58,16 @@ Yesterday we learned about Containers, Containerization, Virtual Machines, Docke
 
 # 10.06.2022
 ## Vijaya
+Yesterday we have learned DevOps, DevOps production of Code/Lifecycle, Continues Integration, Continues Development, DevOps Tools, Jenkins. We have weekly QC and worked on Project2. Today we are going to give Project2 presentation.
 
 ## Paweł
+Yesterday we learned about DevOps and EC2. We also had QC. Today we will be working on our project presentation and then we will present P2.
 
 ## Andres
+Yesterday we learned about DevOps, general steps in the DevOps production of Code/Lifecycle, CI/CD, DevOps Tools, Jenkins, its advantages, disadvantages, and terminology. We also ran a demo using Jenkins. We worked on finishing the projects after that. Today we will prepare project presentation and have the project 2 presentations.
 
 ## Nicolae
+Yesterday we learned about Devops, CI/CD/CD and Jenkins, done a demo with Jenkins. We did worked on project 2 as well. Today is project day, we are gonna do the presentation and show our project.
 
 ## Katarzyna
+Yesterday we were discussing DevOps,CI/CD/CD, Jenkins and EC2. After that we were working on our project 2. Today we will have a project presentation.
